@@ -1,0 +1,18 @@
+<model>
+    <mount>//OPNsense/MDNSReflector</mount>
+    <version>1.0.0</version>
+    <description>mdns-reflector settings</description>
+    <items>
+        <enabled type="BooleanField">
+            <Default>0</Default>
+            <Required>Y</Required>
+        </enabled>
+        <interfaces type="InterfaceField">
+            <Multiple>Y</Multiple>
+        </interfaces>
+        <auto_firewall_rules type="BooleanField">
+            <Default>0</Default>
+            <Required>Y</Required>
+        </auto_firewall_rules>
+    </items>
+</model>

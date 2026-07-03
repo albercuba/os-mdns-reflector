@@ -1,0 +1,5 @@
+<menu>
+   <Services>
+      <MDNSReflector VisibleName="mDNS Reflector" cssClass="fa fa-random fa-fw" url="/ui/mdnsreflector"/>
+   </Services>
+</menu>

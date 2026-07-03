@@ -1,0 +1,24 @@
+<form>
+    <field>
+        <type>header</type>
+        <label>General Settings</label>
+    </field>
+    <field>
+        <id>mdnsreflector.enabled</id>
+        <label>Enable</label>
+        <type>checkbox</type>
+        <help>Enable the reflector.</help>
+    </field>
+    <field>
+        <id>mdnsreflector.interfaces</id>
+        <label>Listen Interfaces</label>
+        <type>select_multiple</type>
+        <help>Select at least two interfaces when the reflector is enabled.</help>
+    </field>
+    <field>
+        <id>mdnsreflector.auto_firewall_rules</id>
+        <label>Automatically create firewall rules</label>
+        <type>checkbox</type>
+        <help>This only creates mDNS discovery rules. You may still need separate service-specific rules for AirPlay, Chromecast, printers, or IoT devices.</help>
+    </field>
+</form>

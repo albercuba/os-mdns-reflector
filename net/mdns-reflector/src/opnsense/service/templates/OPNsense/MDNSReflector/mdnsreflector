@@ -1,0 +1,21 @@
+{% if helpers.exists('OPNsense.MDNSReflector.enabled') and OPNsense.MDNSReflector.enabled == '1' %}
+{% from 'OPNsense/Macros/interface.macro' import physical_interface %}
+{% set osifnames = OPNsense.MDNSReflector.interfaces.split(',') if helpers.exists('OPNsense.MDNSReflector.interfaces') and OPNsense.MDNSReflector.interfaces != '' else [] %}
+{% set interface_list = [] %}
+{% for i in osifnames %}
+{% set physical = physical_interface(i) %}
+{% if physical != '' %}
+{% do interface_list.append(physical) %}
+{% endif %}
+{% endfor %}
+{% if interface_list | length >= 2 %}
+{% set reflector_interfaces = interface_list | join(' ') %}
+mdns_reflector_enable="YES"
+mdns_reflector_interfaces="{{ reflector_interfaces }}"
+mdns_reflector_flags="{{ reflector_interfaces }}"
+{% else %}
+mdns_reflector_enable="NO"
+{% endif %}
+{% else %}
+mdns_reflector_enable="NO"
+{% endif %}

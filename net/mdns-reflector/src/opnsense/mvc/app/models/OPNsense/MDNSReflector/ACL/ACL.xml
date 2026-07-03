@@ -1,0 +1,9 @@
+<acl>
+   <page-services-mdnsreflector>
+      <name>Services: mDNS Reflector</name>
+      <patterns>
+         <pattern>ui/mdnsreflector/*</pattern>
+         <pattern>api/mdnsreflector/*</pattern>
+      </patterns>
+   </page-services-mdnsreflector>
+</acl>
